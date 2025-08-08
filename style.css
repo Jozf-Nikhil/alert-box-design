@@ -1,0 +1,30 @@
+body{
+    background-color: #000a1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+
+}
+
+#showConfirmButton{
+    background-color: #1bcdb5;
+    color: #fff;
+    padding: 15px 32px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+#showConfirmButton:hover{
+    background-color: #166f63;
+}
+.swal2-popup:hover{
+    border: 2px solid #1bcdb5 !important;
+    box-shadow: 0 0 15px rgba(27, 205, 181, 0.6) !important;
+}
